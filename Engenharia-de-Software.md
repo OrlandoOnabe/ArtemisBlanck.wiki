@@ -2,7 +2,7 @@
 ## Catálogo de oportunidades
 | # | Nessecidade do sistema | O que pode ser reutilizado? | Nível de reuso | Estratégia de reuso | Decisão |
 | --- | --- | --- | --- | --- | --- |
-| 1 | --- | --- | --- | --- | --- |
+| 1 | Enviar e-mails avisando sobre  reuniões, prazos e feedbacks  | API para e-mails | Aplicação | API | Reutilizar |
 | 2 | --- | --- | --- | --- | --- |
 | 3 | --- | --- | --- | --- | --- |
 | 4 | --- | --- | --- | --- | --- |
