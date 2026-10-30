@@ -13,3 +13,18 @@
 
 ### Análise e justificativa das decisões
 [conteúdo]
+
+
+## Identificação de componentes
+| Componente | Responsabilidade | Operações realizadas |
+| --- | --- | --- |
+| Orientador | --- | --- | --- |
+| Reunião | --- | --- | --- |
+| TCC | --- | --- | --- |
+| Tarefa | --- | --- | --- | 
+| Feedback | --- | --- | --- |
+| Notificações | --- | --- | --- | 
+
+### Dependência entre os componentes
+
+### Interfaces
