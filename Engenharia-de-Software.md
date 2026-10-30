@@ -28,3 +28,6 @@
 ### Dependência entre os componentes
 
 ### Interfaces
+
+
+# Mapa de domínio
